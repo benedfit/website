@@ -3300,7 +3300,7 @@ __metadata:
     eslint: "npm:10.16.0"
     front-matter: "npm:4.0.2"
     fs-extra: "npm:11.4.1"
-    glob: "npm:15.0.0"
+    glob: "npm:15.0.2"
     html-minifier: "npm:5.5.2"
     husky: "npm:9.1.7"
     jest: "npm:30.5.2"
@@ -6504,13 +6504,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.0":
-  version: 15.0.0
-  resolution: "glob@npm:15.0.0"
+"glob@npm:15.0.2":
+  version: 15.0.2
+  resolution: "glob@npm:15.0.2"
   dependencies:
-    minimatch: "npm:^11.0.5"
+    minimatch: "npm:^11.0.10"
     path-scurry: "npm:^4.1.0"
-  checksum: 10c0/b31eb85d626c005aa511974780dfd720e733339fff38387571d60bc70ae925fe9e7084516df37ef465eec6f1271d0450a3eeaf9ad2b952d612ddeb9d9dbe38ca
+  checksum: 10c0/905b576172ba59957b7a00d26c5611db41d24cb319a7e7e617f52cb21cf3570abaae8ec6c81259a454da6c3c5cad6705c580ccaf7cff30e80ee01fe19cbc286f
   languageName: node
   linkType: hard
 
@@ -9619,13 +9619,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.5":
-  version: 11.0.5
-  resolution: "minimatch@npm:11.0.5"
+"minimatch@npm:^11.0.10, minimatch@npm:^11.0.5":
+  version: 11.0.10
+  resolution: "minimatch@npm:11.0.10"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c0/398cbb80d0faf4d9714d62b9d8a55af4df27d885144317416a6efc1c673705210cbc9b17d263b368b19a91749df9b4769a18fafd5e88eb43326f502267145fc0
+  checksum: 10c0/076259fbe3668047a9ca9ac46aac1eccf3cf2e2ffa6df3ff1fab0f0d628cd197b5d30576639b7e3c7e99a1966a5a5eb6eb5260108f76877c1a73339eabf7c70c
   languageName: node
   linkType: hard
 
