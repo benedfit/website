@@ -2558,12 +2558,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"acorn@npm:^8.15.0, acorn@npm:^8.16.0, acorn@npm:^8.19.0":
-  version: 8.19.0
-  resolution: "acorn@npm:8.19.0"
+"acorn@npm:^8.15.0, acorn@npm:^8.16.0, acorn@npm:^8.19.2":
+  version: 8.19.2
+  resolution: "acorn@npm:8.19.2"
   bin:
     acorn: bin/acorn
-  checksum: 10c0/21007e0ca638dd13d44a0ad26856b7a885cc6c4319cd2bc71694bc8ec3f0606c23ecd12b157e167f909d9d2b2d68d5b50fe3f54211b1aab7c3451a7c801fe62e
+  checksum: 10c0/516a1ece96b716c478762da1a65d89cd0ad4e9bd38626ca01bfad8f13b39d709d3fe709172cade7a6a64e025ffd12d14d17427bb44055d8680222e4738d51d76
   languageName: node
   linkType: hard
 
@@ -3291,7 +3291,7 @@ __metadata:
     front-matter: "npm:4.0.2"
     fs-extra: "npm:11.4.1"
     glob: "npm:15.0.9"
-    html-minifier: "npm:5.5.3"
+    html-minifier: "npm:5.6.0"
     husky: "npm:9.1.7"
     jest: "npm:30.5.2"
     jstransformer-uglify-js: "npm:1.2.0"
@@ -6949,11 +6949,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"html-minifier@npm:5.5.3":
-  version: 5.5.3
-  resolution: "html-minifier@npm:5.5.3"
+"html-minifier@npm:5.6.0":
+  version: 5.6.0
+  resolution: "html-minifier@npm:5.6.0"
   dependencies:
-    acorn: "npm:^8.19.0"
+    acorn: "npm:^8.19.2"
     commander: "npm:^15.1.0"
     entities: "npm:^9.0.0"
     lightningcss: "npm:^1.33.0"
@@ -6967,7 +6967,7 @@ __metadata:
   bin:
     hm: cli.js
     html-minifier: cli.js
-  checksum: 10c0/ee4058bdfe96e8464b9b504c4a327ff32914b9bb4bf8fb38aaf74f322b3bab1e9e516257cf8d66b961a19791f29a972235ecb1827f3ed3e3ac01f513c30b28d9
+  checksum: 10c0/4969c7d3af8351142437f3c6f010d15acc85e6990164d8203a3ef33bf4ad96dc4d1d22b9d10bf2cac6ca52ab38707fce4bb50e482c575609d095945ff710f234
   languageName: node
   linkType: hard
 
