@@ -3248,7 +3248,7 @@ __metadata:
     front-matter: "npm:4.0.2"
     fs-extra: "npm:11.4.1"
     glob: "npm:15.0.20"
-    html-minifier: "npm:5.8.5"
+    html-minifier: "npm:5.8.6"
     husky: "npm:9.1.7"
     jest: "npm:30.5.2"
     jstransformer-uglify-js: "npm:1.2.0"
@@ -6902,9 +6902,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"html-minifier@npm:5.8.5":
-  version: 5.8.5
-  resolution: "html-minifier@npm:5.8.5"
+"html-minifier@npm:5.8.6":
+  version: 5.8.6
+  resolution: "html-minifier@npm:5.8.6"
   dependencies:
     acorn: "npm:^8.19.2"
     commander: "npm:^15.1.0"
@@ -6920,7 +6920,7 @@ __metadata:
   bin:
     hm: cli.js
     html-minifier: cli.js
-  checksum: 10c0/3a1796e1d8d85d0fff89252e4bf2ffef2a10b4bec6f8658d24231c644f51c2bfaa8ebf67ba216914c1a31eb01fc0ab3f10c5fe2af78ffff7873495dc26de00f0
+  checksum: 10c0/204426be4695356136fcfda88e0601fa72a1548931335c83801e2e28603a2c3d55e2982dded57a0a667033b8a46c09dabd9e57e1e7f6e70b8c91ef628186392c
   languageName: node
   linkType: hard
 
